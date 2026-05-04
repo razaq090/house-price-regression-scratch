@@ -1,0 +1,26 @@
+# Environments
+env/
+venv/
+.env
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data Files (Avoid pushing large CSVs and Splits)
+data/raw/*.csv
+data/processed/*.csv
+data/splits/*.npy
+data/splits/*.joblib
+
+# Models and Charts
+models/*.joblib
+models/*.png
+
+# IDEs
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints
