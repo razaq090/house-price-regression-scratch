@@ -1,23 +1,28 @@
 # House Price Regression from Scratch
 
-A simple machine learning project for predicting house prices using linear regression implemented from scratch.
+A machine learning project that predicts house prices using a linear regression model implemented from scratch with Python and NumPy.
 
-## Overview
+## About the Project
 
-This project demonstrates the basic workflow of a regression problem, including data preprocessing, model implementation, training, and evaluation.
+The purpose of this project is to understand how linear regression works internally rather than using a ready-made implementation.
 
-Instead of relying entirely on a machine learning library's built-in regression model, the main regression algorithm is implemented from scratch to better understand how the underlying process works.
+The project covers the basic steps of a regression workflow:
 
-## Features
+- Loading and exploring the dataset
+- Preparing the data
+- Implementing linear regression
+- Training the model
+- Making predictions
+- Evaluating the results
+- Visualizing the predictions
 
-- Data preprocessing
-- Feature preparation
-- Linear regression implementation
-- Model training
-- Prediction
-- Model evaluation
+## Model
 
-## Technologies
+The regression model is implemented using **NumPy**, without using a built-in linear regression algorithm from libraries such as Scikit-learn.
+
+This helps demonstrate the underlying mathematics and training process of a simple regression model.
+
+## Technologies Used
 
 - Python
 - NumPy
@@ -25,11 +30,62 @@ Instead of relying entirely on a machine learning library's built-in regression 
 - Matplotlib
 - Jupyter Notebook
 
-## Project Structure
+## Getting Started
+
+### Clone the repository
+
+```bash
+git clone https://github.com/razaq090/house-price-regression-scratch.git
+cd house-price-regression-scratch
+```
+
+### Install dependencies
+
+```bash
+pip install numpy pandas matplotlib jupyter
+```
+
+### Run the notebook
+
+```bash
+jupyter notebook
+```
+
+Then open the project notebook and run the cells to reproduce the results.
+
+## Project Workflow
 
 ```text
-house-price-regression-scratch/
-│
-├── notebook.ipynb
-├── README.md
-└── ...
+Dataset
+   ↓
+Data Exploration
+   ↓
+Data Preparation
+   ↓
+Linear Regression from Scratch
+   ↓
+Model Training
+   ↓
+Predictions
+   ↓
+Evaluation & Visualization
+```
+
+## What I Learned
+
+Through this project, I practiced:
+
+- Understanding the basic idea behind linear regression
+- Working with numerical datasets
+- Implementing a machine learning algorithm without relying on a pre-built model
+- Using NumPy for mathematical operations
+- Evaluating and visualizing regression results
+
+## Author
+
+**Abdul Razaq Khan**
+GitHub: [razaq090](https://github.com/razaq090)
+
+## License
+
+This project is available for educational and learning purposes.
